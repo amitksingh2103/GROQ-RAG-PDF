@@ -7,8 +7,8 @@ from langchain_chroma import Chroma
 from dotenv import load_dotenv
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_community.chat_message_histories import ChatMessageHistory
-from langchain.chains import create_retrieval_chain, create_history_aware_retriever
-from langchain.chains.combine_documents import create_stuff_documents_chain
+from langchain_core.chains import create_retrieval_chain, create_history_aware_retriever
+from langchain_core.chains.combine_documents import create_stuff_documents_chain
 from langchain_core.runnables.history import RunnableWithMessageHistory
 
 load_dotenv()
@@ -110,3 +110,4 @@ if api_key:
 
 else:
     st.warning("⚠️ Please enter your Groq API key to continue.")
+
